@@ -1,1 +1,11 @@
+<<<<<<< HEAD
 hola desde master
+=======
+hola desde la rama-master
+>>>>>>> rama-master
+
+
+
+
+
+otro cambios
